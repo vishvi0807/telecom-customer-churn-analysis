@@ -1,5 +1,5 @@
 # Telecom Customer Churn Analysis
-**Author:** Vishvi | Data Analyst Intern | Content Creator | Google Data Analyst Certified 
+**Author:** Vishvi | Data Analyst Intern | Content Creator | Google Data Analytics Certified 
 
 ## 1. Project Overview
 
