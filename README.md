@@ -7,7 +7,7 @@ This project analyses customer churn in a telecommunications business using Pyth
 
 The objective is to understand customer churn patterns, identify customer segments with higher churn rates, investigate recorded reasons for customer departures, and develop data-driven recommendations to support customer retention.
 
-This is an independent portfolio case study based on a publicly available dataset. I created a hypothetical business stakeholder scenario to play the Data Analyst role in a better way.
+This is an independent portfolio case study based on a publicly available dataset. I created a hypothetical business stakeholder scenario to demonstrate how I would approach a real customer retention analytics problem.
 
 ---
 
